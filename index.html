@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>redirecting</title></head>
+<body>
+<script>
+  var text = new URLSearchParams(window.location.search).get('text') || '';
+  window.location.href = 'shortcuts://run-shortcut?name=Add%20to%20Work%20Reminders&input=text&text=' + encodeURIComponent(text);
+</script>
+<p>Adding to reminders&hellip;</p>
+</body>
+</html>
